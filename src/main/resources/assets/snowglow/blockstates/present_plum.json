@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "snowglow:block/present_plum"
+    },
+    "facing=east": {
+      "model": "snowglow:block/present_plum",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "snowglow:block/present_plum",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "snowglow:block/present_plum",
+      "y": 270
+    }
+  }
+}

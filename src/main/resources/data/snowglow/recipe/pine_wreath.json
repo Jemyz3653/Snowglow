@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LSL",
+    "L L",
+    "LBL"
+  ],
+  "key": {
+    "L": "minecraft:spruce_leaves",
+    "S": "minecraft:string",
+    "B": "minecraft:sweet_berries"
+  },
+  "result": {
+    "id": "snowglow:pine_wreath",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "PDP",
+    " P "
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "D": "minecraft:green_dye",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "snowglow:present_pine",
+    "count": 2
+  }
+}

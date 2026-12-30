@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "TPT"
+  ],
+  "key": {
+    "P": "snowglow:pine_garland",
+    "T": "minecraft:torch"
+  },
+  "result": {
+    "id": "snowglow:fairy_garland",
+    "count": 1
+  }
+}

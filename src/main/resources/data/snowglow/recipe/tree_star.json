@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " N ",
+    "NTN",
+    " I "
+  ],
+  "key": {
+    "N": "minecraft:gold_nugget",
+    "T": "minecraft:torch",
+    "I": "minecraft:gold_ingot"
+  },
+  "result": {
+    "id": "snowglow:tree_star",
+    "count": 1
+  }
+}

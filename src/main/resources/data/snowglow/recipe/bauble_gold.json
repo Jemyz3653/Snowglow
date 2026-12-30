@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "GDG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "D": "minecraft:yellow_dye",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "snowglow:bauble_gold",
+    "count": 4
+  }
+}

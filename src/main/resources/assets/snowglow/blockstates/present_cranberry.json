@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "snowglow:block/present_cranberry"
+    },
+    "facing=east": {
+      "model": "snowglow:block/present_cranberry",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "snowglow:block/present_cranberry",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "snowglow:block/present_cranberry",
+      "y": 270
+    }
+  }
+}

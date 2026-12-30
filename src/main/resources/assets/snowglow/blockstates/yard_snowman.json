@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "snowglow:block/yard_snowman"
+    },
+    "facing=east": {
+      "model": "snowglow:block/yard_snowman",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "snowglow:block/yard_snowman",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "snowglow:block/yard_snowman",
+      "y": 270
+    }
+  }
+}

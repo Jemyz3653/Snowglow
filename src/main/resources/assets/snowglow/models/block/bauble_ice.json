@@ -1,0 +1,202 @@
+{
+  "parent": "minecraft:block/block",
+  "ambientocclusion": false,
+  "textures": {
+    "gold": "snowglow:block/gold",
+    "ice_glass": "snowglow:block/ice_glass",
+    "particle": "#ice_glass"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        27,
+        38,
+        0
+      ],
+      "translation": [
+        0,
+        0.6,
+        0
+      ],
+      "scale": [
+        0.83,
+        0.83,
+        0.83
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        7.5,
+        12.4,
+        12.8
+      ],
+      "to": [
+        8.5,
+        14.6,
+        16
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gold"
+        },
+        "east": {
+          "texture": "#gold"
+        },
+        "south": {
+          "texture": "#gold"
+        },
+        "west": {
+          "texture": "#gold"
+        },
+        "up": {
+          "texture": "#gold"
+        },
+        "down": {
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "from": [
+        6.7,
+        11,
+        11.6
+      ],
+      "to": [
+        9.3,
+        12.6,
+        14
+      ],
+      "faces": {
+        "north": {
+          "texture": "#gold"
+        },
+        "east": {
+          "texture": "#gold"
+        },
+        "south": {
+          "texture": "#gold"
+        },
+        "west": {
+          "texture": "#gold"
+        },
+        "up": {
+          "texture": "#gold"
+        },
+        "down": {
+          "texture": "#gold"
+        }
+      }
+    },
+    {
+      "from": [
+        5.6,
+        4.0,
+        10.8
+      ],
+      "to": [
+        10.4,
+        5.4,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ice_glass"
+        },
+        "east": {
+          "texture": "#ice_glass"
+        },
+        "south": {
+          "texture": "#ice_glass"
+        },
+        "west": {
+          "texture": "#ice_glass"
+        },
+        "up": {
+          "texture": "#ice_glass"
+        },
+        "down": {
+          "texture": "#ice_glass"
+        }
+      }
+    },
+    {
+      "from": [
+        4.7,
+        5.4,
+        9.6
+      ],
+      "to": [
+        11.3,
+        9.6,
+        15.4
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ice_glass"
+        },
+        "east": {
+          "texture": "#ice_glass"
+        },
+        "south": {
+          "texture": "#ice_glass"
+        },
+        "west": {
+          "texture": "#ice_glass"
+        },
+        "up": {
+          "texture": "#ice_glass"
+        },
+        "down": {
+          "texture": "#ice_glass"
+        }
+      }
+    },
+    {
+      "from": [
+        5.5,
+        9.6,
+        10.8
+      ],
+      "to": [
+        10.5,
+        11,
+        15
+      ],
+      "faces": {
+        "north": {
+          "texture": "#ice_glass"
+        },
+        "east": {
+          "texture": "#ice_glass"
+        },
+        "south": {
+          "texture": "#ice_glass"
+        },
+        "west": {
+          "texture": "#ice_glass"
+        },
+        "up": {
+          "texture": "#ice_glass"
+        },
+        "down": {
+          "texture": "#ice_glass"
+        }
+      }
+    }
+  ]
+}

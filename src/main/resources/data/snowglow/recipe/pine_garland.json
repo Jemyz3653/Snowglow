@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SLS",
+    "LBL"
+  ],
+  "key": {
+    "L": "minecraft:spruce_leaves",
+    "S": "minecraft:string",
+    "B": "minecraft:sweet_berries"
+  },
+  "result": {
+    "id": "snowglow:pine_garland",
+    "count": 3
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "NLN",
+    " F "
+  ],
+  "key": {
+    "L": "minecraft:lantern",
+    "S": "minecraft:snowball",
+    "N": "minecraft:iron_nugget",
+    "F": "minecraft:spruce_fence"
+  },
+  "result": {
+    "id": "snowglow:winter_lantern",
+    "count": 1
+  }
+}

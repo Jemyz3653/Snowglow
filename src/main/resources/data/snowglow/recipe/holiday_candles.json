@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CCC",
+    "LNL"
+  ],
+  "key": {
+    "C": "minecraft:candle",
+    "L": "minecraft:spruce_leaves",
+    "N": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "snowglow:holiday_candles",
+    "count": 1
+  }
+}

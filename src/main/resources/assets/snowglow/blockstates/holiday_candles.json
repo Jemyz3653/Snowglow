@@ -1,0 +1,34 @@
+{
+  "variants": {
+    "facing=north,lit=true": {
+      "model": "snowglow:block/holiday_candles"
+    },
+    "facing=north,lit=false": {
+      "model": "snowglow:block/holiday_candles_off"
+    },
+    "facing=east,lit=true": {
+      "model": "snowglow:block/holiday_candles",
+      "y": 90
+    },
+    "facing=east,lit=false": {
+      "model": "snowglow:block/holiday_candles_off",
+      "y": 90
+    },
+    "facing=south,lit=true": {
+      "model": "snowglow:block/holiday_candles",
+      "y": 180
+    },
+    "facing=south,lit=false": {
+      "model": "snowglow:block/holiday_candles_off",
+      "y": 180
+    },
+    "facing=west,lit=true": {
+      "model": "snowglow:block/holiday_candles",
+      "y": 270
+    },
+    "facing=west,lit=false": {
+      "model": "snowglow:block/holiday_candles_off",
+      "y": 270
+    }
+  }
+}

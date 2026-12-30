@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "snowglow:block/stocking"
+    },
+    "facing=east": {
+      "model": "snowglow:block/stocking",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "snowglow:block/stocking",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "snowglow:block/stocking",
+      "y": 270
+    }
+  }
+}

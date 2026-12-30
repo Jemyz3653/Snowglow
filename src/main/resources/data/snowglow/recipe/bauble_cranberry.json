@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " S ",
+    "GDG"
+  ],
+  "key": {
+    "G": "minecraft:glass",
+    "D": "minecraft:red_dye",
+    "S": "minecraft:string"
+  },
+  "result": {
+    "id": "snowglow:bauble_cranberry",
+    "count": 4
+  }
+}

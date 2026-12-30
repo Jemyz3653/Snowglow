@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " W ",
+    "SCS",
+    " S "
+  ],
+  "key": {
+    "S": "minecraft:snow_block",
+    "W": "minecraft:red_wool",
+    "C": "minecraft:carrot"
+  },
+  "result": {
+    "id": "snowglow:yard_snowman",
+    "count": 1
+  }
+}

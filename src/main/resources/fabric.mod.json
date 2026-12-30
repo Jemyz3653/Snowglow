@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "snowglow",
+  "version": "1.0.0+26.4.1",
+  "name": "Snowglow",
+  "description": "Handcrafted holiday decorations for your home, spruce tree, and snowy garden.",
+  "authors": ["Detemkur Studio", "ChatGPT"],
+  "icon": "assets/snowglow/icon.png",
+  "environment": "*",
+  "entrypoints": {"main": ["studio.detemkur.snowglow.Snowglow"]},
+  "depends": {"fabricloader": ">=0.20.1", "minecraft": "26.4.1", "java": ">=25", "fabric-api": ">=0.170.1"}
+}

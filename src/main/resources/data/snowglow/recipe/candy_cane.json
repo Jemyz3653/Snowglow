@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "RSR",
+    " WS",
+    " R "
+  ],
+  "key": {
+    "R": "minecraft:red_wool",
+    "W": "minecraft:white_wool",
+    "S": "minecraft:sugar"
+  },
+  "result": {
+    "id": "snowglow:candy_cane",
+    "count": 2
+  }
+}

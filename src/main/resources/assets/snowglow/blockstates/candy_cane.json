@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "snowglow:block/candy_cane"
+    },
+    "facing=east": {
+      "model": "snowglow:block/candy_cane",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "snowglow:block/candy_cane",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "snowglow:block/candy_cane",
+      "y": 270
+    }
+  }
+}
